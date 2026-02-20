@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-20T16:22:08 IST" name="NetworkEventsSuite" finished-at="2026-02-20T16:22:22 IST" duration-ms="14728">
+    <groups>
+    </groups>
+    <test started-at="2026-02-20T16:22:08 IST" name="NetworkEventsTest" finished-at="2026-02-20T16:22:22 IST" duration-ms="14728">
+      <class name="demo.NetworkEventsDemoTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:demo.NetworkEventsDemoTest@48f2bd5b]" started-at="2026-02-20T16:22:08 IST" name="setup" finished-at="2026-02-20T16:22:15 IST" duration-ms="7010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="captureNetworkEvents_whileLoadingPage()[pri:0, instance:demo.NetworkEventsDemoTest@48f2bd5b]" started-at="2026-02-20T16:22:15 IST" name="captureNetworkEvents_whileLoadingPage" finished-at="2026-02-20T16:22:22 IST" duration-ms="7350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureNetworkEvents_whileLoadingPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:demo.NetworkEventsDemoTest@48f2bd5b]" started-at="2026-02-20T16:22:22 IST" name="tearDown" finished-at="2026-02-20T16:22:22 IST" duration-ms="329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- demo.NetworkEventsDemoTest -->
+    </test> <!-- NetworkEventsTest -->
+  </suite> <!-- NetworkEventsSuite -->
+</testng-results>

@@ -1,0 +1,13 @@
+<suite name="NetworkEventsSuite"> 
+
+  <test name="NetworkEventsTest"> 
+
+    <classes> 
+
+      <class name="demo.NetworkEventsDemoTest"/> 
+
+    </classes> 
+
+  </test> 
+
+</suite> 
